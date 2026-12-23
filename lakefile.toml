@@ -1,0 +1,16 @@
+name = "jsp_000516_formalization"
+defaultTargets = ["JSP516", "Proof"]
+
+[lean_options]
+pp.unicode.fun = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "5ed2965256430c3649e86755f9576b54eca72435"
+
+[[lean_lib]]
+name = "JSP516"
+
+[[lean_lib]]
+name = "Proof"
